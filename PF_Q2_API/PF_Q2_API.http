@@ -1,0 +1,6 @@
+@PF_Q2_API_HostAddress = http://localhost:5241
+
+GET {{PF_Q2_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
